@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺下载免费安装_九幺免费下载安装包_九幺下载官方免费版</title>
+<meta name="description" content="九幺下载免费安装官方指南：获取九幺免费安装包、查看安装步骤、兼容性说明与安全校验要点，帮助新老用户在手机与电脑上顺利完成九幺下载免费安装。">
+<meta name="keywords" content="九幺下载免费安装,九幺免费下载,九幺安装包,九幺下载官方,九幺下载安装教程">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="九幺下载免费安装_九幺免费下载安装包_九幺下载官方免费版">
+<meta property="og:description" content="九幺下载免费安装官方说明与安装教程，涵盖版本选择、设备兼容、安全校验与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#124a9e;
+  --brand-light:#e8f1ff;
+  --accent:#16b8a3;
+  --accent-dark:#0d8477;
+  --ink:#182235;
+  --ink-2:#3c4a63;
+  --muted:#6a7688;
+  --line:#dde4ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,53,.08);
+  --shadow-hover:0 18px 42px rgba(24,34,53,.15);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+ul,ol{padding-left:1.25rem;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:999;transition:width .12s linear;}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink);}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav a{
+  color:var(--ink-2);font-size:.95rem;font-weight:600;padding:.35rem .1rem;border-radius:6px;
+  transition:color .2s ease,background .2s ease;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);background:var(--brand-light);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:14rem;max-width:45vw;padding:.5rem 2.2rem .5rem .85rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;color:var(--ink);background:#fff;outline:none;
+  transition:border-color .2s ease,box-shadow .2s ease,width .25s ease;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.13);}
+.search-box .icon{position:absolute;right:.65rem;color:var(--muted);pointer-events:none;font-size:.95rem;}
+.menu-toggle{
+  display:none;background:var(--brand-light);border:1px solid #cfe0ff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;font-weight:700;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 82% -10%,rgba(22,184,163,.20),transparent 60%),
+             radial-gradient(900px 480px at 5% 10%,rgba(31,111,235,.18),transparent 60%),
+             linear-gradient(180deg,#eef4ff 0%,#f5f8fd 100%);
+  padding:3.2rem 0 3.6rem;
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #d6e4ff;color:var(--brand-dark);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,111,235,.10);
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.7);}}
+h1{font-size:clamp(1.6rem,3.6vw,2.65rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:.5px;}
+h1 .hl{color:var(--brand);position:relative;}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;background:rgba(22,184,163,.22);border-radius:4px;z-index:-1;}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.78rem 1.45rem;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .16s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3a8bff);color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(31,111,235,.4);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfdffb;}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:.4rem;}
+.hero-stats div strong{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.3;}
+.hero-stats div span{font-size:.83rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid #e6edfa;
+  transform:rotate(.6deg);
+}
+.float-card{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink-2);
+  animation:floaty 5s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+.float-card .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+section:nth-child(even){background:#fff;}
+.section-head{max-width:44rem;margin-bottom:2.1rem;}
+.eyebrow{color:var(--accent-dark);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .45rem;}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;margin:0 0 .65rem;}
+h2+p{color:var(--ink-2);margin:0;}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);margin:0 0 .5rem;line-height:1.45;}
+p{margin:0 0 .9rem;color:var(--ink-2);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;box-shadow:0 4px 18px rgba(24,34,53,.05);
+  transition:transform .2s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dcff;}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.card.tint .ico{background:#e4f8f4;color:var(--accent-dark);}
+.card p:last-child{margin-bottom:0;}
+
+/* 步骤时间线 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;position:relative;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.1rem;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:800;font-size:.82rem;padding:.2rem .65rem;border-radius:999px;
+  box-shadow:0 6px 14px rgba(31,111,235,.3);
+}
+.step h3{margin-top:.6rem;font-size:1.02rem;}
+.step p{font-size:.92rem;margin-bottom:0;}
+
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.28);}
+.chip:focus-visible{outline:3px solid rgba(31,111,235,.4);outline-offset:2px;}
+.version-item{display:none;}
+.version-item.show{display:block;animation:fadeIn .3s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+.version-tag{
+  display:inline-block;font-size:.75rem;font-weight:800;padding:.15rem .6rem;border-radius:6px;
+  background:#eef4ff;color:var(--brand-dark);margin-bottom:.6rem;
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;font-size:.85rem;color:var(--muted);margin-top:.7rem;}
+.meta-row span{display:inline-flex;align-items:center;gap:.3rem;}
+
+/* 文章列表 */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s ease,box-shadow .22s ease;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.post h3{margin:0;font-size:1.1rem;}
+.post p{font-size:.94rem;margin:0;}
+.post .post-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.75rem;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .78rem;font-size:.83rem;
+  color:var(--ink-2);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+.mini-btn.liked{background:#ffeef1;border-color:#ffc4d0;color:#d92b55;}
+.mini-btn.fav{background:#fff4e2;border-color:#ffd8a3;color:#b8730a;}
+.mini-btn.saved-state{background:#e8fff5;border-color:#a9e8c9;color:#0e8a58;}
+.post-detail{display:none;border-top:1px dashed var(--line);margin-top:1rem;padding-top:.9rem;font-size:.92rem;color:var(--ink-2);}
+.post-detail.open{display:block;animation:fadeIn .28s ease;}
+.date-tag{font-size:.8rem;color:var(--muted);letter-spacing:.3px;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .18s ease;
+}
+.faq-q:hover{background:#f4f8ff;}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);font-weight:800;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+.faq-a p{font-size:.93rem;margin:0;}
+
+/* 提示条 */
+.notice{
+  background:linear-gradient(120deg,#eef6ff,#e9fbf7);border:1px solid #cfe6ff;border-radius:var(--radius);
+  padding:1.25rem 1.4rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.notice .n-ico{font-size:1.5rem;line-height:1;flex:0 0 auto;}
+.notice strong{display:block;margin-bottom:.25rem;}
+.notice p{margin:0;font-size:.93rem;}
+
+/* 底部 */
+footer.site-footer{background:#0f1c31;color:#b9c6da;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1);}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem;}
+footer p{color:#94a4bd;font-size:.88rem;margin:0 0 .6rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer a{color:#b9c6da;font-size:.88rem;}
+footer a:hover{color:#5ea6ff;}
+.copyright{padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.82rem;color:#7b8ca6;}
+.footer-cta{
+  display:inline-block;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:700;
+  padding:.6rem 1.15rem;border-radius:10px;font-size:.88rem;
+}
+.footer-cta:hover{color:#fff;filter:brightness(1.08);}
+
+/* 浮动元素 */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:130;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(15,28,49,.94);color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.28);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;max-width:620px;margin:0 auto;width:100%;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.5rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.5rem;}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(24,34,53,.10);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 5vw;
+  }
+  nav ul.open{max-height:340px;padding:.6rem 5vw 1rem;}
+  nav ul li{border-bottom:1px solid #f0f4fa;}
+  nav ul li:last-child{border-bottom:0;}
+  nav ul a{display:block;padding:.8rem .2rem;font-size:.98rem;}
+  .menu-toggle{display:inline-flex;align-items:center;}
+  .search-box input{width:8.5rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .float-card{right:8px;bottom:-14px;font-size:.76rem;}
+  .nav-bar{flex-wrap:wrap;}
+}
+@media (max-width:480px){
+  .search-box input{width:6.5rem;font-size:.85rem;}
+  .hero-stats{gap:1.1rem;}
+  .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九幺下载免费安装 首页">
+      <span class="mark">九幺</span>
+      <span>九幺下载</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#steps">安装步骤</a></li>
+        <li><a href="#versions">版本选择</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#safety">安全校验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索本页内容</label>
+        <input id="searchInput" type="search" placeholder="搜索版本、教程…" autocomplete="off">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-controls="navList" aria-expanded="false">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><i></i>2026 年 12 月最新整理 · 官方免费安装指南</span>
+        <h1 id="heroTitle">九幺下载免费安装：<span class="hl">官方安装包</span>获取与全流程说明</h1>
+        <p class="lead">九幺下载免费安装是许多新用户接触平台的第一步。本页围绕九幺免费下载、安装包校验、设备兼容与安装后配置展开，帮助你在手机或电脑上一次完成九幺下载免费安装，并在后续使用中保持版本稳定、数据安全。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#versions">查看可用安装包</a>
+          <a class="btn btn-ghost" href="#steps">阅读安装步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 类</strong><span>适配设备与系统</span></div>
+          <div><strong>6 步</strong><span>标准安装流程</span></div>
+          <div><strong>100%</strong><span>安装包哈希校验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80" alt="用户在手机上完成九幺下载免费安装并检查安装结果">
+        <div class="float-card"><span class="dot"></span>安装包校验通过</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">OVERVIEW</p>
+        <h2 id="overviewTitle">九幺下载免费安装能解决哪些使用问题</h2>
+        <p>从下载入口识别、安装包真伪判断，到系统权限授予和首次启动配置，九幺下载免费安装涉及的环节并不复杂，但每一步都影响后续使用的稳定性。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⬇️</div>
+          <h3>明确的下载入口</h3>
+          <p>九幺下载免费安装的第一步是认准官方下载入口，避免从第三方聚合站获取来源不明的九幺安装包。官方入口提供的安装文件与当前线上版本保持一致，安装完成后不会出现强制跳转或额外捆绑组件。</p>
+        </article>
+        <article class="card tint">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>完整的安装包信息</h3>
+          <p>每个可下载的九幺安装包都会标注适用系统、文件大小、版本号与更新时间。用户可以在下载前判断是否与自己的设备匹配，减少反复下载和安装失败带来的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>可追溯的安全校验</h3>
+          <p>安装包提供 SHA-256 校验值，安装前比对一次即可确认文件完整。九幺下载免费安装过程中若提示签名异常或文件损坏，通常意味着下载中断或来源不可信，建议重新获取。</p>
+        </article>
+        <article class="card tint">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端一致的体验</h3>
+          <p>九幺下载免费安装覆盖安卓手机、iOS 设备、Windows 与 macOS 四类终端。同一账号在不同设备上的版本信息与设置项保持同步，切换设备不需要重新学习操作路径。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量化的安装体积</h3>
+          <p>九幺安装包对安装体积做了精简处理，常规机型下载与安装总耗时可控制在较短时间内。在移动网络环境下，建议先连接稳定 WiFi 再执行九幺下载免费安装。</p>
+        </article>
+        <article class="card tint">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>平滑的版本升级</h3>
+          <p>九幺下载免费安装完成后，后续更新沿用同一签名证书，可直接覆盖安装并保留原有数据。若跨大版本升级，安装前建议先确认设备剩余存储空间是否充足。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.6rem;">
+        <span class="n-ico" aria-hidden="true">💡</span>
+        <div>
+          <strong>安装前建议</strong>
+          <p>执行九幺下载免费安装前，请确认设备剩余存储空间不少于安装包大小的两倍，并关闭系统自动清理类工具，避免安装进程被中途中断导致文件校验失败。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安装步骤 -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">INSTALL GUIDE</p>
+        <h2 id="stepsTitle">九幺下载免费安装六个标准步骤</h2>
+        <p>按照以下顺序操作，可在三到五分钟内完成九幺下载免费安装，并进入首次启动界面。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认设备与系统版本</h3>
+          <p>在设置中查看系统版本与架构信息，安卓设备确认系统版本号，iOS 设备确认系统版本，电脑端确认处理器架构，再选择对应的九幺安装包。</p>
+        </article>
+        <article class="step">
+          <h3>获取官方安装包</h3>
+          <p>通过官方入口发起九幺免费下载，下载过程中不要使用加速类插件，保证安装包完整获取。下载完成后可在文件管理中确认文件大小与页面标注一致。</p>
+        </article>
+        <article class="step">
+          <h3>执行安全校验</h3>
+          <p>使用系统自带的校验工具或在线哈希工具比对 SHA-256 值。校验一致说明九幺安装包未被篡改，可放心进入下一步安装流程。</p>
+        </article>
+        <article class="step">
+          <h3>授予必要权限</h3>
+          <p>安装时系统可能询问存储与网络权限。仅授予安装与运行所必需的权限，非必要权限可在安装完成后于系统设置中逐项关闭。</p>
+        </article>
+        <article class="step">
+          <h3>完成安装并首次启动</h3>
+          <p>点击安装后等待进度条走完，首次启动会进行基础环境初始化。初始化期间请保持设备电量充足，不要强制退出应用。</p>
+        </article>
+        <article class="step">
+          <h3>校验版本与设置</h3>
+          <p>进入设置页查看当前版本号是否与下载页面一致，同时开启自动检查更新，方便后续第一时间获取九幺下载免费安装的新版本推送。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本选择 -->
+  <section id="versions" aria-labelledby="versionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">DOWNLOADS</p>
+        <h2 id="versionsTitle">九幺下载免费安装：按设备选择安装包</h2>
+        <p>不同终端的九幺安装包在体积与安装方式上存在差异，请根据设备类型筛选查看，选中后即可查看对应说明。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按设备类型筛选安装包">
+        <button class="chip active" data-filter="all" type="button">全部设备</button>
+        <button class="chip" data-filter="android" type="button">安卓手机</button>
+        <button class="chip" data-filter="ios" type="button">iOS 设备</button>
+        <button class="chip" data-filter="windows" type="button">Windows 电脑</button>
+        <button class="chip" data-filter="mac" type="button">macOS 电脑</button>
+      </div>
+
+      <div class="grid grid-2" id="versionGrid">
+        <article class="card version-item show" data-type="android">
+          <span class="version-tag">安卓 · 通用版</span>
+          <h3>九幺安卓安装包</h3>
+          <p>适用于主流安卓机型，采用通用架构打包，安装包体积适中。九幺下载免费安装在安卓端支持直接覆盖升级，历史数据不会丢失。</p>
+          <div class="meta-row">
+            <span>📦 体积约 48MB</span>
+            <span>🔖 版本 9.1.26</span>
+            <span>📅 更新 2026-12-02</span>
+          </div>
+          <div class="post-actions" style="margin-top:.9rem;">
+            <button class="mini-btn copy-link" type="button" data-link="https://example.com/jiuyao/android">复制下载链接</button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏此版本</button>
+          </div>
+        </article>
+
+        <article class="card version-item show" data-type="ios">
+          <span class="version-tag">iOS · 兼容版</span>
+          <h3>九幺 iOS 安装包</h3>
+          <p>适配较新系统的 iOS 设备，安装后需在系统设置中信任开发者描述文件。首次启动请保持网络畅通，以完成配置文件校验。</p>
+          <div class="meta-row">
+            <span>📦 体积约 62MB</span>
+            <span>🔖 版本 9.1.26</span>
+            <span>📅 更新 2026-12-01</span>
+          </div>
+          <div class="post-actions" style="margin-top:.9rem;">
+            <button class="mini-btn copy-link" type="button" data-link="https://example.com/jiuyao/ios">复制下载链接</button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏此版本</button>
+          </div>
+        </article>
+
+        <article class="card version-item show" data-type="windows">
+          <span class="version-tag">Windows · 桌面版</span>
+          <h3>九幺 Windows 安装包</h3>
+          <p>支持 64 位系统，安装时建议使用默认路径。九幺下载免费安装在桌面端会同时注册文件关联与快捷方式，安装完成后可直接从开始菜单启动。</p>
+          <div class="meta-row">
+            <span>📦 体积约 86MB</span>
+            <span>🔖 版本 9.1.24</span>
+            <span>📅 更新 2026-11-28</span>
+          </div>
+          <div class="post-actions" style="margin-top:.9rem;">
+            <button class="mini-btn copy-link" type="button" data-link="https://example.com/jiuyao/windows">复制下载链接</button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏此版本</button>
+          </div>
+        </article>
+
+        <article class="card version-item show" data-type="mac">
+          <span class="version-tag">macOS · 桌面版</span>
+          <h3>九幺 macOS 安装包</h3>
+          <p>以磁盘映像方式分发，拖入应用程序文件夹即完成安装。首次打开若被系统拦截至隐私设置中放行，之后即可正常使用。</p>
+          <div class="meta-row">
+            <span>📦 体积约 94MB</span>
+            <span>🔖 版本 9.1.24</span>
+            <span>📅 更新 2026-11-29</span>
+          </div>
+          <div class="post-actions" style="margin-top:.9rem;">
+            <button class="mini-btn copy-link" type="button" data-link="https://example.com/jiuyao/mac">复制下载链接</button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏此版本</button>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" style="margin-top:1.1rem;font-size:.9rem;color:var(--muted);"></p>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">NEWS</p>
+        <h2 id="newsTitle">九幺下载免费安装相关资讯与解析</h2>
+        <p>围绕版本发布、安装体验优化与设备兼容性，整理近期与九幺下载免费安装密切相关的动态，便于用户判断升级时机。</p>
+      </div>
+      <div class="grid grid-2" id="postList">
+        <article class="post" data-keywords="安卓 安装 兼容 升级">
+          <span class="date-tag">2026-12-02 · 版本发布</span>
+          <h3>九幺 9.1.26 安卓版发布：安装流程进一步精简</h3>
+          <p>本次更新重点优化了九幺下载免费安装的中间环节，权限申请合并为一次确认，安装完成后的首次引导页也由三页缩减为一页，新用户上手路径更短。</p>
+          <p>同时修复了部分机型在安装过程中因存储权限延迟而出现的卡顿问题，建议旧版本用户及时覆盖升级。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>官方说明中提到，新版安装包在打包阶段即完成了部分资源预压缩，用户在下载完成后剩余的安装写入时间明显缩短。对于内存较小的旧款安卓机型，这一改动尤为明显。</p>
+            <p>此外，9.1.26 版本对自动检查更新的频率做了调整，从每次启动检查改为每日一次，减少后台网络请求，对流量敏感的用户更为友好。</p>
+          </div>
+        </article>
+
+        <article class="post" data-keywords="ios 描述文件 信任 安装">
+          <span class="date-tag">2026-12-01 · 使用技巧</span>
+          <h3>iOS 设备完成九幺安装后是否需要信任描述文件</h3>
+          <p>在 iOS 端执行九幺下载免费安装时，部分设备会在首次启动前提示「未受信任的开发者」。这属于系统层面的常规提示，按引导进入设置完成信任即可。</p>
+          <p>信任操作只需一次，之后同签名下的覆盖升级不再重复提示，这也是建议长期使用官方安装包的原因之一。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>若在信任描述文件之后仍然无法启动，可先检查系统时间是否为自动同步状态。时间偏差过大可能影响签名校验，导致启动被系统拒绝。</p>
+            <p>另外，部分企业网络环境会限制描述文件下载，遇到下载中断时建议切换至手机热点完成九幺下载免费安装。</p>
+          </div>
+        </article>
+
+        <article class="post" data-keywords="windows 桌面 路径 快捷方式">
+          <span class="date-tag">2026-11-28 · 桌面端</span>
+          <h3>Windows 端安装路径选择与磁盘占用说明</h3>
+          <p>Windows 版九幺下载免费安装默认写入系统盘，若系统盘空间紧张，可在安装向导中手动指定其他磁盘，安装完成后快捷方式仍会自动创建。</p>
+          <p>需要提醒的是，覆盖升级时新版本会沿用旧的安装路径，更换磁盘前建议先卸载旧版本再重新安装。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">74</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>桌面端安装完成后会生成开始菜单项与桌面快捷方式，二者可在系统设置中单独关闭。对于追求桌面整洁的用户，保留开始菜单项已足够。</p>
+            <p>若安装过程中被安全软件拦截，请确认下载来源为官方地址，再将其加入信任列表后重新执行安装。</p>
+          </div>
+        </article>
+
+        <article class="post" data-keywords="安全 校验 哈希 签名">
+          <span class="date-tag">2026-11-26 · 安全解析</span>
+          <h3>如何判断九幺安装包是否完整可靠</h3>
+          <p>判断安装包可靠性的核心是两件事：来源与哈希值。来源决定文件是否出自官方，哈希值决定文件在传输过程中是否被完整保存。</p>
+          <p>建议在九幺下载免费安装前，先将下载所得文件与页面公布的校验值比对一次，避免因网络中断导致的半成品文件进入安装流程。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">153</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>安卓端可在文件管理器中长按安装包查看文件大小，与页面标注一致后再执行安装。电脑端则可使用命令行计算校验值，操作门槛并不高。</p>
+            <p>如果多次下载后校验值仍不一致，通常与本地网络代理或浏览器缓存有关，清理缓存并更换网络环境后重新获取即可。</p>
+          </div>
+        </article>
+
+        <article class="post" data-keywords="mac 磁盘映像 隐私设置">
+          <span class="date-tag">2026-11-24 · 兼容性</span>
+          <h3>macOS 端安装后被系统拦截的处理思路</h3>
+          <p>macOS 对第三方应用的来源检查较为严格，首次打开九幺可能被提示「无法验证开发者」。这不是安装失败，而是系统保密机制的正常表现。</p>
+          <p>在系统设置的隐私与安全性面板中确认放行即可，后续升级会沿用相同的确认状态。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">61</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>安装时请将应用拖入「应用程序」文件夹而非桌面，否则系统可能因路径问题重复提示。拖入后可在启动台直接检索并打开。</p>
+            <p>如遇映像文件无法挂载，请确认下载过程完整，必要时删除旧文件重新获取九幺下载免费安装的桌面端安装包。</p>
+          </div>
+        </article>
+
+        <article class="post" data-keywords="存储 空间 清理 升级">
+          <span class="date-tag">2026-11-20 · 实用建议</span>
+          <h3>安装前如何预留足够的存储空间</h3>
+          <p>九幺下载免费安装在解压阶段会临时占用额外空间，实际所需容量通常为安装包体积的两倍左右。空间不足是安装失败最常见的原因之一。</p>
+          <p>建议在安装前清理系统缓存与临时文件，为后续的版本升级也留出余量。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">89</span></button>
+            <button class="mini-btn fav-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn detail-toggle" type="button" aria-expanded="false">展开全文</button>
+          </div>
+          <div class="post-detail">
+            <p>安卓端可优先清理应用缓存而非数据，避免误删重要内容。电脑端则可借助系统自带的磁盘清理工具释放临时目录。</p>
+            <p>若存储空间确实紧张，可先卸载不再使用的旧版九幺安装包文件，再执行新的安装流程。</p>
+          </div>
+        </article>
+      </div>
+      <p id="searchHint" style="margin-top:1.1rem;font-size:.9rem;color:var(--muted);"></p>
+    </div>
+  </section>
+
+  <!-- 安全校验 -->
+  <section id="safety" aria-labelledby="safetyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">SECURITY</p>
+        <h2 id="safetyTitle">安全校验与安装过程中的注意事项</h2>
+        <p>九幺下载免费安装的可靠性取决于三个环节：下载来源可信、文件完整、权限授予克制。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>来源可信</h3>
+          <p>优先从官方入口获取九幺安装包，不要轻信搜索结果中的聚合下载页。来源不明的安装文件可能被二次打包，带来无法预期的后台行为。</p>
+        </article>
+        <article class="card tint">
+          <h3>文件完整</h3>
+          <p>下载完成后比对文件体积与哈希校验值。两者一致说明传输过程没有损坏，可以进入安装环节。若不一致，请删除文件后重新下载。</p>
+        </article>
+        <article class="card">
+          <h3>权限克制</h3>
+          <p>安装过程中若请求与功能无关的权限，应选择暂不授予。九幺下载免费安装本身只需要安装与网络相关的基础权限，其余权限可在使用中按需开启。</p>
+        </article>
+        <article class="card tint">
+          <h3>环境干净</h3>
+          <p>安装时暂时关闭系统的自动清理与加速工具，避免其在安装写入阶段扫描或中断文件，从而造成安装进度异常。</p>
+        </article>
+        <article class="card">
+          <h3>升级有序</h3>
+          <p>跨大版本升级前先确认设备剩余空间与网络稳定性，升级过程中不要强制退出。小版本更新可直接覆盖安装，无需卸载旧版。</p>
+        </article>
+        <article class="card tint">
+          <h3>异常可查</h3>
+          <p>出现安装失败时，先查看系统给出的错误提示，再对应检查存储空间、网络状态与文件完整性。多数问题都可通过重新获取安装包解决。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">九幺下载免费安装常见问题解答</h2>
+        <p>点击问题展开查看详细说明，以下内容覆盖安装失败、权限提示、版本升级等高频疑问。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>九幺下载免费安装需要付费吗？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>安装包本身免费获取，安装过程不产生费用。若后续有增值服务，会在使用前明确告知，安装环节不会出现强制付费步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>安装包下载完成后提示无法打开，如何处理？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>先确认文件体积是否与页面标注一致，若明显偏小说明下载中断，需要重新获取。文件完整时，按系统提示完成信任或放行操作即可正常打开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>覆盖安装会不会清空已有数据？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>同一签名下的覆盖安装会保留原有数据与设置。跨大版本升级前仍建议确认设备存储空间充足，避免升级中断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>安装过程中提示存储空间不足怎么办？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>解压阶段需要约两倍安装包体积的可用空间。建议清理系统缓存与临时文件，或删除不再需要的旧版安装包后重新执行九幺下载免费安装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么首次启动比后续启动慢？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>首次启动需要完成基础环境初始化与必要的配置校验，耗时略长属于正常现象。初始化完成后再次启动会明显更快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何确认自己安装的是最新版本？</span>
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在设置页查看版本号，并与本页版本列表中的编号比对即可。开启自动检查更新后，有新版本时系统会主动提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九幺下载</h4>
+        <p>专注为九幺用户提供清晰的九幺下载免费安装指引，覆盖安装包获取、校验、设备兼容与版本升级等实用内容。</p>
+        <a class="footer-cta" href="#versions">查看安装包</a>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#steps">安装步骤</a></li>
+          <li><a href="#versions">版本选择</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#safety">安全校验说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#steps">安装失败排查</a></li>
+          <li><a href="#news">设备兼容动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>设备支持</h4>
+        <ul>
+          <li><a href="#versions">安卓手机安装包</a></li>
+          <li><a href="#versions">iOS 安装说明</a></li>
+          <li><a href="#versions">Windows 桌面版</a></li>
+          <li><a href="#versions">macOS 桌面版</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九幺下载 版权所有</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"九幺下载",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"九幺下载免费安装官方指引，提供九幺安装包获取、校验、安装步骤与设备兼容说明。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/#top",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"九幺",
+      "operatingSystem":"Android, iOS, Windows, macOS",
+      "applicationCategory":"Application",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "description":"九幺下载免费安装说明页面，涵盖九幺免费下载、安装包校验与版本升级。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"九幺下载免费安装需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"安装包本身免费获取，安装过程不产生费用，安装环节不会出现强制付费步骤。"}},
+        {"@type":"Question","name":"覆盖安装会不会清空已有数据？","acceptedAnswer":{"@type":"Answer","text":"同一签名下的覆盖安装会保留原有数据与设置，升级前建议确认存储空间充足。"}},
+        {"@type":"Question","name":"安装过程中提示存储空间不足怎么办？","acceptedAnswer":{"@type":"Answer","text":"建议清理系统缓存与临时文件，确保可用空间约为安装包体积的两倍后重新安装。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 滚动进度与回到顶部 */
+  var progress = document.getElementById('progress');
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    var st = window.pageYOffset || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (st / h * 100) : 0) + '%';
+    if(st > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 版本筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var versionItems = document.querySelectorAll('.version-item');
+  var filterHint = document.getElementById('filterHint');
+  function applyFilter(type){
+    var shown = 0;
+    versionItems.forEach(function(item){
+      var match = (type === 'all' || item.getAttribute('data-type') === type);
+      item.classList.toggle('show', match);
+      if(match) shown++;
+    });
+    filterHint.textContent = type === 'all'
+      ? '当前显示全部 ' + shown + ' 个平台的九幺安装包。'
+      : '已筛选：当前显示 ' + shown + ' 个对应的九幺安装包。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 复制下载链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      var done = function(){
+        btn.classList.add('saved-state');
+        btn.textContent = '✓ 链接已复制';
+        showToast('下载链接已复制，可直接粘贴到浏览器打开。');
+        setTimeout(function(){
+          btn.classList.remove('saved-state');
+          btn.textContent = '复制下载链接';
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link, done); });
+      } else {
+        fallbackCopy(link, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('fav');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在本页快速查看。' : '已取消收藏。');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+    });
+  });
+
+  /* 展开全文 */
+  document.querySelectorAll('.detail-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var post = btn.closest('.post');
+      var detail = post.querySelector('.post-detail');
+      var open = detail.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var posts = document.querySelectorAll('#postList .post');
+  var searchHint = document.getElementById('searchHint');
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      posts.forEach(function(p){ p.style.display = ''; });
+      searchHint.textContent = '';
+      return;
+    }
+    var count = 0;
+    posts.forEach(function(p){
+      var text = (p.textContent + ' ' + (p.getAttribute('data-keywords') || '')).toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      p.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    searchHint.textContent = count > 0
+      ? '找到 ' + count + ' 条与「' + searchInput.value.trim() + '」相关的九幺下载免费安装资讯。'
+      : '未找到匹配内容，可尝试「安装」「校验」「安卓」等关键词。';
+  });
+
+  /* 初始化 */
+  onScroll();
+})();
+</script>
+</body>
+</html>
